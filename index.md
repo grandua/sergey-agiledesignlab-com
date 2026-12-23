@@ -9,11 +9,11 @@ description: 20+ years hands-on CTO & Software Architect (.NET, TypeScript, Azur
 **Hands-On CTO, Software Architect & AI-Augmented Delivery**  
 *Saving the world from spaghetti code.*
 
-20+ years building, rescuing, and scaling production enterprise systems (`.NET / C#`, `TypeScript`, `Azure`, `SQL Server`, `AI agents`) across Wall Street, Fortune 500, and startups — now powered by [DigitalWorker](https://agiledigitalworker.com/), the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
+20+ years building, rescuing, and scaling production enterprise systems (`.NET / C#`, `TypeScript`, `Azure`, `SQL Server`, `AI agents`) across Wall Street, Fortune 500, and startups — now powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
 
 - **Direct Inquiry:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry)
-- **Live Portfolio, Video Demos & Case Studies:** [contra.com/sergey_getmanets_ksayq94y](https://contra.com/sergey_getmanets_ksayq94y)
-- **Profiles:** [GitHub](https://github.com/grandua) · [LinkedIn](https://www.linkedin.com/in/grand/) · [DigitalWorker](https://agiledigitalworker.com/)
+- **Live Portfolio, Video Demos & Case Studies:** <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">contra.com/sergey_getmanets_ksayq94y</a>
+- **Profiles:** <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>
 
 ---
 
@@ -26,7 +26,7 @@ All fixed-scope diagnostic engagements are **100% credited** toward any follow-o
 | **48-Hour Single-Module AI Code Triage** | **$950** fixed | 2 days | Deep architectural audit of one painful module or PR, concrete defect & coupling findings, and a prioritized refactoring plan you can execute immediately. |
 | **5-Day AI-Codebase Diagnostic + 1 Live Pilot PR** | **$2,800** fixed | 5 days | Full codebase & architecture risk diagnostic, cleanup roadmap, **plus 1 production-grade refactored & tested pilot PR** merged to prove velocity and quality. |
 | **Senior .NET, TypeScript & AI-Agent Contract Dev** | **$70/hr** | Ongoing | Hands-on 0-to-1 builds, vibe-code rescues, incremental legacy modernization, and MCP / AI-agent integrations — delivered with strict TDD and Clean Architecture. |
-| **DigitalWorker Agent / Reviewer Onboarding** | Contact for pricing | Custom | Turnkey repo setup, custom engineering rules, and first PR architecture audit. *(Self-serve free trial, no card: [agiledigitalworker.com](https://agiledigitalworker.com/))* |
+| **DigitalWorker Agent / Reviewer Onboarding** | Contact for pricing | Custom | Turnkey repo setup, custom engineering rules, and first PR architecture audit. *(Self-serve free trial, no card: <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a>)* |
 
 ---
 
@@ -40,10 +40,10 @@ AI types code ~100× faster than a human — yet real-world delivery stalls when
 
 - **Commercial Underwriting Platform (~51.3K LOC, solo 0-to-1):** ~2,300+ runtime tests, ~85 commits/month sustained for nearly a year. Processes top-10 US bank digital PDFs sub-second with zero AI and 25+ page scanned PDFs via cloud OCR + VLMs/LLMs — saving 15–30 minutes per report for 6 sales reps and an underwriter.
 - **Enterprise Legacy Rescue (9 months vs. 10-year stall):** Rescued a 10-year stalled enterprise billing platform in 9 months by introducing strict architectural boundaries and incremental modernization.
-- **DigitalWorker Agent & Reviewer ([agiledigitalworker.com](https://agiledigitalworker.com/)):** Autonomous ticket-to-PR AI coding agent and read-only ~100-item PR architecture reviewer (GitHub Apps, free trial).
-- **Encapsulate CLI ([NuGet](https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI)):** Free local `.NET 10` Roslyn code-smell detector exposing *Feature Envy* and *Primitive Obsession* in seconds — built 100% end-to-end by DigitalWorker Agent (`Issue #27 → PR #29`, `132` unit tests).
+- **DigitalWorker Agent & Reviewer (<a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a>):** Autonomous ticket-to-PR AI coding agent and read-only ~100-item PR architecture reviewer (GitHub Apps, free trial).
+- **Encapsulate CLI (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">NuGet</a>):** Free local `.NET 10` Roslyn code-smell detector exposing *Feature Envy* and *Primitive Obsession* in seconds — built 100% end-to-end by DigitalWorker Agent (`Issue #27 → PR #29`, `132` unit tests).
 - **Trello MCP Server:** Production `.NET` Model Context Protocol (MCP) server exposing 12 typed Trello board, list, and card tools over JSON-RPC stdio.
-- **SSAS Entity Framework Provider ([GitHub](https://github.com/grandua/SsasEntityFrameworkProvider)) & US Patent `#9,355,143`:** Open-source ADO.NET Entity Framework provider translating standard LINQ queries into multidimensional MDX for sub-second OLAP cube queries.
+- **SSAS Entity Framework Provider (<a href="https://github.com/grandua/SsasEntityFrameworkProvider" target="_blank" rel="noopener noreferrer">GitHub</a>) & US Patent `#9,355,143`:** Open-source ADO.NET Entity Framework provider translating standard LINQ queries into multidimensional MDX for sub-second OLAP cube queries.
 - **Track Record:** 13 tier-1 enterprise clients (Microsoft, Dell, Bank of America, Vantage, and more), early XP team experience alongside Ron Jeffries, Microsoft Azure Certified (`AZ-900`).
 
 ---
@@ -51,4 +51,4 @@ AI types code ~100× faster than a human — yet real-world delivery stalls when
 ## Ready to Start?
 
 - **Email directly:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Services%20Inquiry%20%E2%80%94%2048-Hr%20Triage%20%2F%205-Day%20Diagnostic%20%2F%20Contract)
-- **Book or review full case studies on Contra:** [contra.com/sergey_getmanets_ksayq94y](https://contra.com/sergey_getmanets_ksayq94y)
+- **Book or review full case studies on Contra:** <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">contra.com/sergey_getmanets_ksayq94y</a>
