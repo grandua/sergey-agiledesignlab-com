@@ -1,0 +1,93 @@
+<!-- PostHog sitewide analytics — same project as agiledigitalworker.com. Self-exclusion: visit /?no_track once per browser. -->
+<script>
+(function () {
+  if (window.__dwPostHogLoaded) return;
+  window.__dwPostHogLoaded = true;
+
+  var noTrack = false;
+  try {
+    if (new URLSearchParams(window.location.search).has('no_track')) localStorage.setItem('dw_no_track', '1');
+    noTrack = localStorage.getItem('dw_no_track') === '1';
+  } catch (e) {}
+  window.__dwNoTrack = noTrack;
+
+  var p = new URLSearchParams(window.location.search);
+  var campaign = p.get('utm_campaign');
+  var source = p.get('utm_source');
+  var medium = p.get('utm_medium');
+  try {
+    if (campaign) sessionStorage.setItem('dw_utm_campaign', campaign);
+    if (source) sessionStorage.setItem('dw_utm_source', source);
+    if (medium) sessionStorage.setItem('dw_utm_medium', medium);
+    campaign = campaign || sessionStorage.getItem('dw_utm_campaign');
+    source = source || sessionStorage.getItem('dw_utm_source');
+    medium = medium || sessionStorage.getItem('dw_utm_medium');
+  } catch (e) {}
+
+  var utmProps = (campaign || source || medium) ? {
+    dw_utm_campaign: campaign || 'none',
+    dw_utm_source: source || 'none',
+    dw_utm_medium: medium || 'none'
+  } : null;
+
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+". (stub)"},o="init capture register register_once unregister identify reset get_distinct_id alias set_config".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+
+  if (!noTrack) {
+    window.posthog.init('phc_t38qtiviVF5hykpwcEWfMZrZiew4rfy688wjamNQ5mCt', {
+      api_host: 'https://us.i.posthog.com',
+      autocapture: true,
+      disable_session_recording: false,
+      session_recording: { maskAllInputs: true },
+      capture_pageview: false,
+      capture_pageleave: true,
+      persistence: 'localStorage',
+      person_profiles: 'identified_only',
+      loaded: function (ph) {
+        if (utmProps) ph.register(utmProps);
+        ph.capture('$pageview');
+      }
+    });
+  }
+
+  function track(name, props) {
+    if (window.__dwNoTrack) return;
+    if (window.posthog && typeof window.posthog.capture === 'function') {
+      window.posthog.capture(name, props);
+    }
+  }
+
+  var scrollThresholds = [25, 50, 75, 100];
+  var scrollFired = {};
+  window.addEventListener('scroll', function () {
+    var h = document.documentElement;
+    if (h.scrollHeight <= 0) return;
+    var pct = ((h.scrollTop + window.innerHeight) / h.scrollHeight) * 100;
+    scrollThresholds.forEach(function (t) {
+      if (pct >= t && !scrollFired[t]) {
+        scrollFired[t] = true;
+        track('scroll_milestone', { depth: t });
+      }
+    });
+  }, { passive: true });
+
+  function injectMailtoUtms() {
+    if (!utmProps) return;
+    var refLine = '\n\n---\nRef: campaign=' + utmProps.dw_utm_campaign + ';source=' + utmProps.dw_utm_source;
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+      if (a.dataset.dwUtmInjected) return;
+      a.dataset.dwUtmInjected = '1';
+      if (/[?&]body=/i.test(a.href)) {
+        a.href += encodeURIComponent(refLine);
+      } else {
+        a.href += (a.href.indexOf('?') === -1 ? '?' : '&') + 'body=' + encodeURIComponent(refLine);
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', injectMailtoUtms);
+  } else {
+    injectMailtoUtms();
+  }
+})();
+</script>
