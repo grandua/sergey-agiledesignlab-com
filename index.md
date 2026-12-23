@@ -11,7 +11,7 @@ description: 20+ years hands-on CTO & Software Architect (.NET, TypeScript, Azur
 
 20+ years building, rescuing, and scaling production enterprise systems (`.NET / C#`, `TypeScript`, `Azure`, `SQL Server`, `AI agents`) across Wall Street, Fortune 500, and startups — now powered by [DigitalWorker](https://agiledigitalworker.com/), the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
 
-- **Direct Inquiry:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry)
+- **Direct Inquiry:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry)
 - **Live Portfolio, Video Demos & Case Studies:** [contra.com/sergey_getmanets_ksayq94y](https://contra.com/sergey_getmanets_ksayq94y)
 - **Profiles:** [GitHub](https://github.com/grandua) · [LinkedIn](https://www.linkedin.com/in/grand/) · [DigitalWorker](https://agiledigitalworker.com/)
 
@@ -50,5 +50,5 @@ AI types code ~100× faster than a human — yet real-world delivery stalls when
 
 ## Ready to Start?
 
-- **Email directly:** [info@agiledigitalworker.com](mailto:info@agiledigitalworker.com?subject=Services%20Inquiry%20%E2%80%94%2048-Hr%20Triage%20%2F%205-Day%20Diagnostic%20%2F%20Contract)
+- **Email directly:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Services%20Inquiry%20%E2%80%94%2048-Hr%20Triage%20%2F%205-Day%20Diagnostic%20%2F%20Contract)
 - **Book or review full case studies on Contra:** [contra.com/sergey_getmanets_ksayq94y](https://contra.com/sergey_getmanets_ksayq94y)
