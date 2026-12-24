@@ -12,6 +12,7 @@ description: 20+ years hands-on CTO & Software Architect (.NET, TypeScript, Azur
 20+ years building, rescuing, and scaling production enterprise systems (`.NET / C#`, `TypeScript`, `Azure`, `SQL Server`, `AI agents`) across Wall Street, Fortune 500, and startups — now powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
 
 - **Direct Inquiry:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry)
+- **Book a Call:** <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Free 15-min Fit Call</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">30-min Advisory ($150)</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">60-min Deep-Dive ($250)</a>
 - **Resume:** <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Download / View Resume (Google Drive)</strong></a>
 - **Live Portfolio, Video Demos & Case Studies:** <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">contra.com/sergey_getmanets_ksayq94y</a>
 - **Profiles:** <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>
@@ -24,6 +25,9 @@ All fixed-scope diagnostic engagements are **100% credited** toward any follow-o
 
 | Engagement | Price | Timeline | What You Get |
 |---|---|---|---|
+| **15-min Diagnostic Fit Call** | **Free** | Fridays 1–7 PM ET | Quick scoping call for the `$950` triage, `$2,800` diagnostic, AI integration, or sprints. <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Book free slot →</a> |
+| **30-min Technical Advisory Call (Any Topic)** | **$150** fixed | 30 min | Architecture review, AI-code issues, LLM/RAG/MCP integration, second opinion, or hiring advice. Stripe upfront; **100% credited**. <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">Book ($150) →</a> |
+| **60-min Architecture & AI Strategy Deep-Dive** | **$250** fixed | 60 min | Deep-dive on system architecture, AI-codebase rescue strategy, legacy modernization, or AI integration. Stripe upfront; **100% credited**. <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">Book ($250) →</a> |
 | **48-Hour Single-Module AI Code Triage** | **$950** fixed | 2 days | Deep architectural audit of one painful module or PR, concrete defect & coupling findings, and a prioritized refactoring plan you can execute immediately. |
 | **5-Day AI-Codebase Diagnostic + 1 Live Pilot PR** | **$2,800** fixed | 5 days | Full codebase & architecture risk diagnostic, cleanup roadmap, **plus 1 production-grade refactored & tested pilot PR** merged to prove velocity and quality. |
 | **AI Integration & Agent Readiness Audit / Sprint** | **Custom / Sprint-based** | 1–2 weeks | MCP developemnt, LLM, RAG, and Model Context Protocol (MCP) integration — architecture review, guardrails, cost modeling, and tested implementation merged via PRs. |
@@ -52,5 +56,6 @@ AI types code ~100× faster than a human — yet real-world delivery stalls when
 
 ## Ready to Start?
 
+- **Book a Call (Cal.com):** <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Free 15-min Fit Call (Fridays 1–7 PM ET)</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">30-min Technical Advisory ($150)</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">60-min Architecture & AI Strategy ($250)</a>
 - **Email directly:** [sergey@agiledigitalworker.com](mailto:sergey@agiledigitalworker.com?subject=Services%20Inquiry%20%E2%80%94%2048-Hr%20Triage%20%2F%205-Day%20Diagnostic%20%2F%20Contract)
 - **Book or review full case studies on Contra:** <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">contra.com/sergey_getmanets_ksayq94y</a>
