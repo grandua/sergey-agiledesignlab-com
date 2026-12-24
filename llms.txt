@@ -1,0 +1,248 @@
+# Sergey Getmanets — Hands-On CTO, Software Architect & AI Engineering Services
+
+> Personal services site: https://sergey.agiledesignlab.com/
+> Direct inquiry: sergey@agiledigitalworker.com
+> Portfolio & case studies: https://contra.com/sergey_getmanets_ksayq94y
+> Product (free trial, no card): https://agiledigitalworker.com/
+> Source resume: Sergey G lead CV.docx (last modified 2026-12-22)
+
+## Key Offers
+- 48-Hour Single-Module AI Code Triage: $950 fixed (2 days, 100% credited toward follow-on sprint)
+- 5-Day AI-Codebase Diagnostic + 1 Live Pilot PR: $2,800 fixed (5 days, 100% credited toward follow-on sprint)
+- Senior .NET, TypeScript & AI-Agent Contract Dev: Custom / Sprint-based (ongoing)
+- DigitalWorker Agent / Reviewer Onboarding: Contact for pricing (custom)
+
+## Resume Content (Extracted)
+## Sergey Getmanets
+
+Startup CTO & Forward Deployed Engineer — founder of DigitalWorker, my own AI engineering agent
+
+You can fast-read this resume by reading italic and bold parts only!
+
+Email: sergey@agiledigitalworker.com LinkedIn: https://www.linkedin.com/in/grand
+
+My latest resume on Google Drive: https://docs.google.com/document/d/1SYqjqvcZdEs79_7HUuYjSnkC9cldePRh
+
+### Past Clients
+
+Microsoft, Dell, JPMC, Citadel, BNY Mellon, Credit Suisse, UBS, Bank of America, Citibank, Verisk Analytics, Lab49, SunGard, Vantage Commodities.
+
+### Core Stack & Proof
+
+20+ yrs C#/TypeScript/Python/Azure/GCP, 0-to-1 AI underwriting system at 85 commits/mo, 9-month rescue of a 10-year stalled billing platform, Ron Jeffries XP team, US Patent #9,355,143
+
+Portfolio
+
+https://contra.com/sergey_getmanets_ksayq94y — Live demos, architecture case studies & before/after diffs (DigitalWorker AI Agent/Reviewer, Encapsulate CLI, 51K-LOC Underwriting Platform, Trello MCP, SSAS EF Provider)
+
+### Chief Technology Officer (CTO) & Forward Deployed Engineer (FDE) for hire — powered by DigitalWorker, my own AI agent
+
+Saving the world from spaghetti code.I make software development exciting by enabling speed 4x-6x times faster speed than default AI at day one and past 50.000 lines of code, because my work is powered by DigitalWorker, the AI engineering agent I built. Here is why:
+
+AI types code ~100× faster than your best developer. Teams ship 1.26× faster at best — and 19% slower on mature codebases. Typing was never the bottleneck.Where did the other ~99× go? Lost at review, in debugging, on the rewrite. Shipping software was never a typing, compiling, or algorithm contest. It was always about architecture, design, and judgment. The speed is real; without working guardrails, it expires at the first draft. I help companies and teams to collect the rest.
+
+DigitalWorker Agent takes a task card and produces a tested, reviewed pull request under an enforced engineering process — the same discipline I apply by hand, automated.
+
+Using my AI engineering workflows, I delivered a separate greenfield commercial system with ~53,000 lines of code and 4,000 automated tests to production in 5 months. In parallel — alongside a full-time CTO role — I maintained a steady ~85 commits/month for nearly a year on a ~51,000-line commercial underwriting codebase (the Simmons Capital project below). Judge the output yourself in the generated pull requests — no account needed.
+
+Got a legacy codebase everyone's afraid to touch? I wrap it in tests and steadily modernize it into clean architecture — or leave it alone and build what comes next. Your call.
+
+Ways to work with me: - Contract development — my services, AI-assisted end to end: architecture, implementation, code review, and delivery and incremental legacy modernization. - DigitalWorker as a service — the agent itself, for teams that want AI-assisted delivery that actually follows instructions — a rigorous engineering process without the usual AI slop. Details and evidence: https://youtu.be/oZ8WUoXZof4, https://agiledigitalworker.com
+
+### Technical Skills
+
+Generative AI:
+
+- Agentic coding AI: Devin, Codex, Cursor AI, GitHub Copilot, OpenCode, Claude Code.
+
+- AI integration: Retrieval-Augmented Generation (RAG)/embeddings, function calling, LLM Evaluation (evals), Microsoft.Extensions.AI, Model Context Protocol (MCP) C# SDK, Microsoft Semantic Kernel, LangChain.
+
+- LLMs: Claude, Gemini, OpenAI/ChatGPT; open-source: DeepSeek, GLM, Kimi, BERT, T5 — local inference via Ollama.
+
+- NLP: synthetic training-dataset generation, NLTK
+
+- Vector stores & RAG tooling: LanceDB, ChromaDB.
+
+- No-code/fusion: n8n, make.com, Power Automate, Zapier, LangFlow.
+
+Cloud: Azure (Azure Document Intelligence, Azure OpenAI, Azure DevOps, Entra ID, App Registrations, RBAC, Azure Monitor), Google Cloud (Vertex AI), AWS. Microsoft Azure Fundamentals (AZ-900) certified.
+
+Architecture: On all projects: system design and class design. On projects I architect — Clean Architecture with Rich Domain Model, Domain-driven Design (DDD), domain-coordinated executor-only infrastructure, layered modular monolith. Used on client projects: Microservices, Micro Frontends, REST, SOA, component-based, N-tier, CQRS, Event Sourcing, dimensional data warehousing, multidimensional and tabular modeling, vector databases, PEAA, GoF patterns, UML.
+
+Languages: C#, TypeScript, JavaScript, Python, PowerShell, MSBuild.
+
+Query languages: LINQ, RxJS, SQL, Power Query M, DAX, MDX, VizQL, regular expressions.
+
+Frameworks & libraries (.NET): .NET, .NET Core, .NET Framework 1–4.8, ASP.NET Core, ASP.NET, RESTful web services, OData Web API, async/await, multi-threading, PLINQ/TPL.
+
+Web: Angular, React, RxJS, HTML, CSS, Jest, jQuery, Angular Material, Bootstrap, JSON, SignalR, webhooks (publisher and subscriber); Auth0, OpenID, CORS.
+
+Data access: ORM patterns and tools — LINQ, Entity Framework Core (Code First migrations, Fluent API), EF 4.1–6.1, Dapper, ADO.NET, ADOMD.NET.
+
+Databases: MS SQL Server 2005–2019, Azure SQL, PostgreSQL, IBM DB2, SSAS (multidimensional + tabular), Azure Analysis Services; data modeling, performance optimization, testable ETL, profiling, dev-side administration. BI & reporting: Power BI, Tableau. Testable ETL— EntityFramework.Extended, LINQ to SQL/CSV/Excel; self-service — Power Query, M, PowerQueryNet; SqlBulkCopy, SharePoint CSOM.
+
+CD/build: Docker, Git, Azure DevOps, GitHub Actions, MSBuild, EF migrations, NuGet, npm, yarn, pip, Octopus Deploy. CI & quality: xUnit.net, NUnit, MSTest, Jest, Moq, NSubstitute, SonarQube, ReSharper.
+
+### Experience
+
+#### Simmons Capital — Brooklyn NY · 9/2025–10/2026
+
+Chief Technology Officer (startup CTO) / Forward Deployed Engineer (FDE), .NET, Angular, AI, Azure, Vertex AI
+
+https://simmonscap.com/ , https://linkedin.com/company/simmonscap
+
+- Single-handedly designed the product, architected and developed - 0-to-1 - a merchant-cash-advance (MCA) underwriting application for an MCA broker that processes both digital and scanned Bank Statement PDFs using a combination of cloud AI OCR, visual language models (VLMs), LLMs and programmatic text parsing and generates a full underwriting report from multiple bank statements.
+
+- ~51,000 lines of code, 2,000 unit tests, developed at steady ~85 commits a month. Supports digital PDFs of any size from the 10 largest US banks via programmatic text parsing (no AI at all) and 25+ page scanned PDFs from all US banks.
+
+- PDF processing costs only a few cents per page due to a combination of programmatic processing for digital PDFs and using low-cost vision models and cloud document intelligence for scanned PDFs. Sub-second processing for digital PDFs from top 10 US banks, fully asynchronous 1-5 minutes processing for scanned PDFs and all other banks. LLM evals / accuracy checks. Manual review time saved ~15-30 minutes for a typical Bank Scrub report.
+
+- Self-service configuration UI for MCA funder list updates. In production use by 6 sales representatives and an underwriter.
+
+- Embedded directly with founders and end users (sales reps, underwriter), collected direction, priorities and feedback firsthand; no specs, no intermediaries
+
+- Architecture: Clean Architecture with Rich Domain Model, layered modular monolith, domain-coordinated executor-only infrastructure. Stack: .NET 9, Angular 19, PowerShell, bash. Environment: JetBrains Rider, Cursor, Codex, Devin Cascade/Local, Linux (Ubuntu), Vertex AI, Azure AI Document Intelligence
+
+#### Agile Design LLC — onsite + remote · 10/2024–present
+
+#### Software Architect / Full Stack Engineer, Founder + independent consulting, .NET, AI, Azure, Vertex AI, OpenRouter AI
+
+- DigitalWorker (current project) — designed, built and operate an AI engineering agent that turns task cards into tested, reviewed pull requests under an enforced engineering process (instruction-following engine, review checklists, verifiable output). Landing page: https://agiledigitalworker.com
+
+- Supporting AI-agent infrastructure: Trello MCP server for agent-driven project management.
+
+- Independent consulting and contract development using AI-assisted delivery —C2C, short or long term.
+
+- Architecture: Clean Architecture with Rich Domain Model, layered modular monolith, domain-coordinated executor-only infrastructure
+
+#### Microsoft via ICONMA · remote · 03/2024–09/2024
+
+Full-stack Engineer, .NET, React and AI
+
+- Feedback 360, Microsoft Copilot and Unified Action Tracker — AI, React.js, .NET Web API and Azure Functions.
+
+- Build and deploy Azure Web Apps and Azure Functions via Azure DevOps.
+
+- Azure security: Entra ID, App Registrations, RBAC. Monitoring via Azure Monitor.
+
+- Environment: VS 2022, VS Code, GitHub Copilot, Microsoft Copilot, Azure DevOps.
+
+- Stack: React, .NET Core, ASP.NET Web API, Azure Functions.
+
+#### BNY Mellon via LanceSoft · NYC, hybrid · 11/2023–01/2024
+
+Angular and SQL developer
+
+- Dynamic commentary capture system: embed links to any BI dashboard in the bank, define commentary attributes dynamically, associate values per dashboard.
+
+- Stack: Angular 14, OData Web API, MS SQL Server (JSON type). (No Gen AI tools were permitted at BNY Mellon — all work was manual.)
+
+#### Pinnacle Poker LLC · NJ · 02/2023–11/2023
+
+Principal Software Architect / Full-stack Engineer, NET, generative-AI and Power BI
+
+- MaxES — the first application generating maximally exploitative poker strategies against real population ranges: massive hand-history DB analysis + Poker Solver. UI on a single OO model — no DB or UI code duplication. (C#, TypeScript, Naked Objects SPA, Angular, ASP.NET Web API, EF Core). Demos: https://www.youtube.com/watch?v=eiWf85BIEnM , https://youtu.be/VmmS7oTEDaI ;
+
+- Environment: VS 2022, VS Code, GitHub Copilot. Stack: .NET Core, Web API, Excel-DNA, Power BI, Angular 13/17, EF Core + migrations, xUnit, Power Query M, SQL Server, LanceDB, ChromaDB, Python (pytest, unittest.mock).
+
+#### Citibank via Matrix · Jersey City, hybrid · 08/2022–02/2023
+
+Software Architect / Full-stack Engineer, .NET and Angular
+
+- Excel parsing/upload in Angular/TypeScript; client-certificate auth in ASP.NET Core + Nginx; new API endpoints; Outlook email templates; Elasticsearch troubleshooting. Stack: Angular 10/7, C#, .NET Core 3.1, .NET 4.8, ASP.NET Core, Web API, SQL Server 2019, EF 6.4/Core, Elasticsearch, Kibana, Docker, Bitbucket, Scrum, CI/CD.
+
+#### Dell via Pyramid Consulting · remote · 08/2020–08/2022
+
+.NET and Angular Full-stack Engineer
+
+- sales.dell.com — Angular front end + ASP.NET Core microservices and legacy ASP.NET services automating Dell sales-force work.
+
+- Environment: Rider, VS Code; REST microservices, CQRS, event sourcing, PCF, Azure DevOps, GitLab, TeamCity, Octopus Deploy, full CI/CD. Stack: Angular 10/7, C#, .NET Core 3.1, .NET 4.6–4.8, ASP.NET Core, Web API, SQL Server 2019, EF 6.4/Core, MongoDB, Redis, RabbitMQ, Kafka.
+
+#### Agile Design LLC · NYC · 05/2020–08/2020
+
+Software Architect / Full-stack Engineer, .NET, Angular and Power BI
+
+- Poker-training web application — learn exploitative play from the best players. Stack: C#, .NET Core 3.1, Naked Objects SPA, ASP.NET Core, Web API, EF Code First + migrations, Angular 7, Power Query M, SSAS Tabular, Azure DevOps, fully automated build/test/deploy.
+
+#### JPMC, Citadel and ADP via Lab49 · NYC · 01/2018–05/2020
+
+Full-stack Engineer, .NET, React and Angular
+
+- Compliance data-entry forms; hedge-fund management app; senior-management reporting with data warehouse and data versioning; Tableau operational-risk dashboards Stack: Angular 7, React/Redux/Saga, TypeScript, AWS (EC2, S3), Tableau/VizQL, Power Query, Impala/Hadoop, Cucumber/BDD, ASP.NET, Web API, .NET Core, EF, Dapper, SQL Server, Docker, TeamCity.
+
+#### Bank of America via Matlen Silver · Jersey City · 04/2016–01/2018
+
+Full-stack Engineer, .NET and Angular
+
+- Tech Portal — internal project-management, work-item tracking and reporting app integrating JIRA, MS Project, PowerPoint, Excel for proprietary BofA PM workflows.
+
+#### Vantage Commodities (client) via SunGard · NYC · 10/2013–03/2016
+
+Software Architect, .NET and BI
+
+- Banking operational accounting system for a specialty energy-sector lender: temporal-table record versioning, bank/CSV/SharePoint/Excel integrations, automated bank-to-disbursement matching, loan-interest calculation, SSAS accounting cube, interactive Excel reporting.
+
+- Risk and client-attrition SSAS cubes + web/Excel reporting; SharePoint Online file-integration utility; Excel as code-free validating front end; testable ETL; Naked Objects MVC reference-data Web-UI; CI/CD + code-quality metrics; consulting on AD rollout and datacenter-to-cloud (AWS) migration; architecture artifacts and hiring standards; external software and team acquisition evaluations.
+
+- Environment: Test-driven Development (TDD) + Domain-driven Development (DDD), tight startup budget, embedded with stakeholder, users and DevOps; SQL Server 2012, O365, AWS (EC2, S3), Git+Gitflow, JIRA Kanban. Stack: .NET, xUnit, EF + EF.Extended, ASP.NET MVC, Naked Objects MVC, SSAS multidimensional, MDX, DevExpress PivotGrid, O365 SharePoint Online.
+
+### General Summary
+
+I am a generalizing specialist capable of building software and IT systems from scratch.
+
+Extremely strong complexity management skills — Agile architecture, decomposition, emergent design, test automation — backed by 20+ years of IT experience, including work in mature Agile teams.
+
+I regularly produce reliable, simple and maintainable (easy to read, test, reuse, extend and modify) architecture, design and code — and I convey that knowledge to anyone interested.
+
+I have a track record of organizing effective Agile and Lean (Kanban) processes, automating and measuring quality, and building trust between development and business.
+
+Unusually fast, low-risk application development and prototyping using a combination of Entity Framework Code First migrations, Kanban, Agile architecture, Test-driven development (TDD), and Domain-driven Development (DDD) — now accelerated further by DigitalWorker's AI-assisted delivery.
+
+Financial services, accounting and insurance experience
+
+### Technical Summary
+
+Technology depth in .NET, Angular/TypeScript, scaffolding and rapid application development, ORMs, databases, Agile data warehousing, BI, Excel automation, deployment and release automation, AI integration (chatbots and agents — Microsoft Semantic Kernel, Model Context Protocol (MCP)).
+
+Exceptionally wide technology breadth: AI, cloud (Azure), .NET, JavaScript SPA frameworks, asynchronous and reactive programming, high-volume data and BI systems, test automation. Agile (Kanban, XP, Scrum) process expertise.
+
+Deep expertise in complexity and state management: Test 1st Test-driven Development for every type of code, regular and DB refactoring, incremental legacy modernization (Strangler Fig pattern), Rich Domain Model, DDD, SOLID, Real OOP with Rich Domain Model (not Anemic Domain Model); DDD; functional programming (loop-less, immutable patterns).
+
+Well versed in Patterns of Enterprise Application Architecture and GoF Design Patterns.
+
+Complete full-stack engineer: not only SPA + .NET + Entity Framework, but also self-service Agile ETL, modern BI and interactive reporting, Agile process and Agile architecture. Full Microsoft stack + Angular/React + Power BI.
+
+Specialization: Line-of-business applications with Web-UI and databases; Rapid Application Development (RAD); Scaling software with your business, effective complexity management — simple Agile architecture for small and large organizations. Complex problems solved fast and reliably.
+
+### Innovation, Differentiating Services and Know-How
+
+- AI-assisted delivery at production quality — DigitalWorker enforces an engineering process that general-purpose AI assistants do not.
+
+- Fast, low-risk line-of-business development.
+
+- Avoiding validation/filtering duplication across DB, middle tier and UI.
+
+- Testable complex ETL at high data volume; Agile architecture applied to data integration, warehousing and reporting.
+
+- Scaling for users, data, team size, code size, domain complexity and combinatorial test-path explosion; data warehouses without manual denormalization.
+
+- Kanban-based release/config/status management with fully automated reversible deployments synchronized with DB schema changes, environments, configuration, branching and work-item states.
+
+- Agile architecture consulting, diagnostic/assessment and coaching.
+
+- Database refactoring, including DB splitting and cross-DB table moves, versioned and reversable deployment of DB changes.
+
+- Mixing OOP and functional programming.
+
+### Education & Certification
+
+- Master's degree in economic statistics (economist)
+
+- Microsoft Azure Fundamentals (AZ-900) — https://www.credly.com/badges/993de1a3-f74a-4849-a5a5-d067b0080ab2/public_url
+
+- Other training: Capital Markets
+
+### Patents
+
+US patent #9,355,143 — "Systems and methods for providing a simplified application programming interface for converting from two-dimensional query languages into multi-dimensional query languages to query multi-dimensional data sources and MDX servers."
