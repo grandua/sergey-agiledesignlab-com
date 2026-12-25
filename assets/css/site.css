@@ -674,27 +674,82 @@ details.dw-acc[open] summary::after {
 }
 .site-footer {
   max-width: var(--maxw);
-  margin: 0 auto 28px;
+  margin: 0 auto 32px;
   background: var(--band);
   border: 1px solid var(--border-soft);
-  border-radius: 12px;
-  padding: 22px 28px;
+  border-radius: 14px;
+  padding: 28px 32px 20px;
   font-size: 13px;
   color: var(--muted);
 }
-.site-footer > .container {
-  max-width: none;
-  margin: 0;
-  padding: 0;
+.ft-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr 1.15fr;
+  gap: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-soft);
 }
-.footer-inner {
+.ft-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.ft-id img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.ft-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+}
+.ft-loc {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.ft-tag {
+  font-size: 13.5px;
+  font-style: italic;
+  color: var(--ink-2);
+  margin: 0;
+}
+.site-footer h4 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.ft-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13.5px;
+}
+.ft-links a {
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.ft-links a:hover { color: var(--accent); }
+.ft-links a.ft-pri {
+  color: var(--accent);
+  font-weight: 600;
+}
+.ft-bot {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
+  padding-top: 14px;
+  font-size: 12.5px;
 }
-.footer-links a { color: var(--ink-2); }
-.footer-links a:hover { color: var(--accent); }
 
 @media (max-width: 860px) {
   .nav-items, .brand .sub { display: none; }
@@ -706,7 +761,8 @@ details.dw-acc[open] summary::after {
   .proof-grid,
   .visual-proof,
   .cap-list,
-  .cred-list {
+  .cred-list,
+  .ft-grid {
     grid-template-columns: 1fr;
   }
   .hero-title { font-size: 26px; }
