@@ -5,6 +5,7 @@
   "@type": "Person",
   "@id": "https://sergey.agiledesignlab.com/#person",
   "name": "Sergey Getmanets",
+  "image": "https://sergey.agiledesignlab.com/assets/sergey-headshot.jpg",
   "jobTitle": "Fractional CTO, Software Architect & Forward-Deployed AI Engineer",
   "description": "20+ years Fractional CTO, Software Architect & Forward-Deployed AI Engineer (.NET / C#, TypeScript, Azure, AI agents). From-scratch line-of-business .NET + TypeScript builds, AI-code & legacy rescues, database refactoring, and fixed-scope codebase diagnostics.",
   "url": "https://sergey.agiledesignlab.com/",
@@ -116,6 +117,90 @@
 
 <!-- Lightweight CTA & layout styles layered cleanly on jekyll-theme-primer -->
 <style>
+  .sg-hero {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+  .sg-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #d0d7de;
+    flex-shrink: 0;
+  }
+  .sg-hero-meta h1 {
+    margin: 0 0 4px !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+  }
+  .sg-hero-role {
+    font-weight: 600;
+    margin: 0 0 2px;
+    line-height: 1.35;
+  }
+  .sg-hero-tagline {
+    font-style: italic;
+    color: #57606a;
+    margin: 0;
+  }
+  .sg-outcome-headline {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 10px 0 10px;
+    color: #1f2328;
+  }
+  .sg-video-card {
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    padding: 12px;
+    background: #f6f8fa;
+    margin: 16px 0;
+  }
+  .sg-video-card img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #d0d7de;
+  }
+  .sg-video-cap {
+    font-size: 13.5px;
+    color: #424a53;
+    margin-top: 8px;
+    line-height: 1.45;
+  }
+  .sg-start-cue {
+    font-size: 14px;
+    background: #f0f6ff;
+    border-left: 3px solid #0969da;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    margin: 10px 0 16px;
+  }
+  .sg-inline-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    padding: 12px 14px;
+    background: #f6f8fa;
+    margin: 12px 0 16px;
+  }
+  @media (max-width: 520px) {
+    .sg-hero {
+      gap: 12px;
+    }
+    .sg-avatar {
+      width: 68px;
+      height: 68px;
+    }
+  }
   .sg-cta-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

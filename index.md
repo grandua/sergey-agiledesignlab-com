@@ -1,20 +1,26 @@
 ---
 layout: default
-title: Sergey Getmanets — Fractional CTO, Software Architect & AI Engineer
-description: 20+ yrs hands-on CTO, Software Architect & Forward-Deployed AI Engineer (.NET, TypeScript, Azure). From-scratch builds, AI-code & legacy rescues, fixed-scope diagnostics.
+title: Fractional CTO, Software Architect & AI Engineer
+description: 20+ yrs Fractional CTO, Software Architect & Forward-Deployed AI Engineer (.NET, TypeScript, Azure). From-scratch builds, AI-code & legacy rescues, fixed-scope diagnostics.
 ---
 
-# Sergey Getmanets
+<div class="sg-hero">
+  <img src="/assets/sergey-headshot.jpg" alt="Sergey Getmanets — Fractional CTO, Software Architect and AI Engineer" class="sg-avatar" width="84" height="84">
+  <div class="sg-hero-meta">
+    <h1>Sergey Getmanets</h1>
+    <p class="sg-hero-role">Fractional &amp; Startup Chief Technology Officer (CTO) · Software Architect · Forward-Deployed AI Engineer</p>
+    <p class="sg-hero-tagline">Saving the world from spaghetti code.</p>
+  </div>
+</div>
 
-**Fractional & Startup Chief Technology Officer (CTO) · Software Architect · Forward-Deployed AI Engineer**  
-*Saving the world from spaghetti code.*
+<p class="sg-outcome-headline">Ship software 4–6× faster than regular AI on day one and keep pulling away past 50K+ lines, or rescue stalled AI and legacy code without starting over.</p>
 
-I help startups and engineering teams build **from-scratch (0-to-1) `.NET + TypeScript` systems**, rescue **stalled AI-generated or legacy codebases**, and ship **production AI integrations**. The software I build stays fast to change and grow past 50K+ lines of code. 20+ years hands-on across Wall Street, Fortune 500, and startups — now powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and automated code-review assistant (PR reviewer) I built at **Agile Design LLC**.
+I help startups and engineering teams build new `.NET + TypeScript` systems from scratch, stabilize brittle AI-generated or legacy apps, and ship production AI integrations. Backed by 20+ years hands-on across Wall Street, Fortune 500, and startups, and powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and code-review assistant I built at **Agile Design LLC**.
 
 <div class="sg-cta-grid">
   <div class="sg-cta-card sg-cta-card--primary">
-    <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--primary">Book a Free 15-min Diagnostic Fit Call</a>
-    <span class="sg-cta-sub">Fridays 1–7 PM ET · quick scoping for triage, diagnostics, AI sprints, or from-scratch builds</span>
+    <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--primary">Book a Free 15-min Scoping Call</a>
+    <span class="sg-cta-sub">Free fit calls Fridays 1–7 PM ET. Need help sooner? Book a $150 call (100% credited) or email directly.</span>
   </div>
   <div class="sg-cta-card">
     <a href="#services" class="sg-cta-btn sg-cta-btn--secondary">See Fixed-Scope Diagnostics ($950 / $2,800)</a>
@@ -24,7 +30,8 @@ I help startups and engineering teams build **from-scratch (0-to-1) `.NET + Type
 
 <p class="sg-utility-links">
   <strong>Paid Calls:</strong> <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">30-min Advisory ($150)</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">60-min Strategy Deep-Dive ($250)</a><br>
-  <strong>Direct &amp; Proof:</strong> <a href="mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">sergey@agiledigitalworker.com</a> · <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Resume (Google Drive)</strong></a> · <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">Portfolio &amp; Video Demos (Contra)</a> · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">Watch Overview Video (YouTube)</a> · <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker (Free Trial)</a>
+  <strong>Self-Serve Product:</strong> <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer"><strong>Try DigitalWorker Free Trial</strong></a> (no card)<br>
+  <strong>Direct &amp; Proof:</strong> <a href="mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">sergey@agiledigitalworker.com</a> · <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Resume (Google Drive)</strong></a> · <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">Portfolio &amp; Video Demos (Contra)</a> · <a href="https://youtu.be/oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">Watch Overview Video (YouTube)</a> · <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </p>
 
 <div class="sg-clients">
@@ -43,16 +50,46 @@ I combine **20+ years of hands-on software architecture and disciplined, automat
 
 **Got a legacy or AI-built ("vibe-coded") codebase everyone is afraid to touch?** I lock down existing behavior with automated safety-net tests (characterization tests) and modernize it step by step into clean architecture — or leave it alone and build what comes next. Your call.
 
+<div class="sg-video-card">
+  <a href="https://youtu.be/oZ8WUoXZof4" target="_blank" rel="noopener noreferrer" aria-label="Watch the DigitalWorker overview video on YouTube">
+    <img src="https://agiledigitalworker.com/Videos/DW-intro.png" alt="DigitalWorker overview video — how enforced AI guardrails keep delivery 4 to 6x faster past 50K+ lines">
+  </a>
+  <div class="sg-video-cap"><strong>Watch (2 min): How DigitalWorker Holds Delivery Pace Past 50K+ Lines</strong> — see why raw AI speed stalls after the first draft and how enforced design, tests, and PR review work in practice. <a href="https://youtu.be/oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a></div>
+</div>
+
+<div class="sg-inline-cta">
+  <span><strong>Want to test the agent on your own code first?</strong></span>
+  <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--secondary">Try DigitalWorker Free (No Card) →</a>
+</div>
+
+---
+
+<a id="reducing-your-risks"></a>
+## Reducing Your Risks
+
+Hiring a senior architect or bringing AI into a live codebase carries real risk. Every engagement is structured to remove it before you commit:
+
+- **Scoped Actionability Refund Guarantee:** If a `$950` triage or `$2,800` diagnostic fails to pinpoint concrete, high-priority architectural risks or pain hotspots with a step-by-step remediation plan, I revise once or refund the diagnostic fee in full within 7 days.
+- **100% Fee Credit & Zero Vendor Lock-In:** Your diagnostic fee is credited in full toward a follow-on sprint started within 60 days — and the written findings report and scope of work (SOW) belong to you outright. Hand them to your internal team or any other developer.
+- **Pay-on-Approval Milestones (No Open-Ended Billing):** Delivery sprints run on bounded milestones with clear acceptance criteria — never more than one milestone at risk. Optional escrow via a marketplace wrapper is available if your procurement requires it.
+- **Zero-Breakage Engineering Safety:** Legacy code is locked down with automated safety-net tests (characterization tests) before refactoring — gradual side-by-side modernization (Strangler Fig), never a blind ground-up rewrite. Releases use automated, reversible deployments (CI/CD) synchronized with versioned database schema migrations, and every change lands as an inspectable code review (PR) before merge.
+- **Verify Before Sharing Private Code:** Inspect live <a href="https://github.com/grandua/Digital-Worker-Demo/pulls" target="_blank" rel="noopener noreferrer">DigitalWorker demo code reviews (PRs)</a>, run <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">Encapsulate CLI</a> locally on your own `.NET` code, try the read-only <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker Reviewer free trial</a>, or request private client references.
+- **Transparent Boundaries:** I do not promise blanket *"100% bug-free / 100% secure"* software, and I do not quote blind fixed-price rescue totals before inspecting the repository.
+
 ---
 
 <a id="services"></a>
 ## Services & Offers
 
+<div class="sg-start-cue">
+  <strong>Not sure where to start?</strong> Most clients start with the <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Free 15-min Scoping Call</a>, or jump straight into the <strong>$950 48-Hour Triage</strong> (100% credited toward any follow-on sprint).
+</div>
+
 ### 1. Start Fast — Fit & Advisory Calls
 
 | Engagement | Price | Timeline | What You Get |
 |---|---|---|---|
-| **15-min Diagnostic Fit Call** | **Free** | Fridays 1–7 PM ET | Quick scoping call for the `$950` triage, `$2,800` diagnostic, AI integration, or delivery sprints. <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Book free slot →</a> |
+| **15-min Scoping & Fit Call** | **Free** | Fridays 1–7 PM ET | Quick scoping call for the `$950` triage, `$2,800` diagnostic, AI integration, or delivery sprints. <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Book free slot →</a> |
 | **30-min Technical Advisory Call (Any Topic)** | **$150** fixed | 30 min | Architecture review, AI-code issues, AI tool & document-search integrations (LLMs / RAG / MCP), second opinion, or hiring advice. Stripe upfront; **100% credited**. <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">Book ($150) →</a> |
 | **60-min Architecture & AI Strategy Deep-Dive** | **$250** fixed | 60 min | Deep-dive on system architecture, AI-codebase rescue strategy, legacy modernization, or AI integration. Stripe upfront; **100% credited**. <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">Book ($250) →</a> |
 
@@ -76,20 +113,6 @@ Both fixed diagnostics include **three built-in protections**: **100% fee credit
 
 ---
 
-<a id="reducing-your-risks"></a>
-## Reducing Your Risks
-
-Hiring a senior architect or bringing AI into a live codebase carries real risk. Every engagement is structured to remove it before you commit:
-
-- **Scoped Actionability Refund Guarantee:** If a `$950` triage or `$2,800` diagnostic fails to pinpoint concrete, high-priority architectural risks or pain hotspots with a step-by-step remediation plan, I revise once or refund the diagnostic fee in full within 7 days.
-- **100% Fee Credit & Zero Vendor Lock-In:** Your diagnostic fee is credited in full toward a follow-on sprint started within 60 days — and the written findings report and scope of work (SOW) belong to you outright. Hand them to your internal team or any other developer.
-- **Pay-on-Approval Milestones (No Open-Ended Billing):** Delivery sprints run on bounded milestones with clear acceptance criteria — never more than one milestone at risk. Optional escrow via a marketplace wrapper is available if your procurement requires it.
-- **Zero-Breakage Engineering Safety:** Legacy code is locked down with automated safety-net tests (characterization tests) before refactoring — gradual side-by-side modernization (Strangler Fig), never a blind ground-up rewrite. Releases use automated, reversible deployments (CI/CD) synchronized with versioned database schema migrations, and every change lands as an inspectable code review (PR) before merge.
-- **Verify Before Sharing Private Code:** Inspect live <a href="https://github.com/grandua/Digital-Worker-Demo/pulls" target="_blank" rel="noopener noreferrer">DigitalWorker demo code reviews (PRs)</a>, run <a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">Encapsulate CLI</a> locally on your own `.NET` code, try the read-only <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker Reviewer free trial</a>, or request private client references.
-- **Transparent Boundaries:** I do not promise blanket *"100% bug-free / 100% secure"* software, and I do not quote blind fixed-price rescue totals before inspecting the repository.
-
----
-
 ## Who This Is For & How I Work
 
 I embed directly with founders, CTOs, and end users — **no layers of specs or intermediaries** — translating technical trade-offs into plain English so business and engineering stay aligned.
@@ -99,7 +122,7 @@ I embed directly with founders, CTOs, and end users — **no layers of specs or 
   - **Architectural spikes, new-technology minimum viable products (MVPs for AI / MCP / VLM / RAG feasibility), and architectural blueprints** built as a clean foundation for what comes next.
   - Engineering teams looking for **architecture diagnostics, modernization guidance, or practical coaching** so your own developers own the system afterward.
 - **Not a fit if:**
-  - You want a **lowest-bid, basic throwaway data-entry prototype (CRUD)** with no architectural intent, or someone to bolt unverified patches onto a tangled production app without tests.
+  - You are shopping for the lowest-bid throwaway prototype or quick untested patches on a tangled app. A cheap freelancer or raw AI prompt is faster for that. I work best on real apps, architectural spikes, and teams that care about what happens after month 3.
 - **Engagement flexibility:** Fixed-scope diagnostics, sprint-based company-to-company (C2C) engagements, Fractional Chief Technology Officer (CTO) / Architecture advisory, and **open to select full-time Startup CTO or Forward-Deployed Engineer (FDE) roles**.
 
 ---
@@ -109,11 +132,23 @@ I embed directly with founders, CTOs, and end users — **no layers of specs or 
 - **Commercial Underwriting Platform (~51.3K lines of code, solo from-scratch build):** ~2,300+ automated tests, sustained ~85 code commits/month for nearly a year alongside a full-time CTO role. Processes top-10 US bank digital PDFs sub-second with zero AI and 25+ page scanned PDFs via cloud document text extraction (OCR) + vision/language AI models (VLMs / LLMs) for cents per page — saving 15–30 minutes per report for 6 sales reps and an underwriter.
 - **Separate Greenfield Commercial System (~53K lines of code, ~4,000 automated tests in 5 months):** Delivered solo to production using the same enforced AI engineering workflow that DigitalWorker automates.
 - **Enterprise Legacy Rescue (9 months vs. 10-year stall):** Took over an order-management and billing platform stuck in development for 10 years and shipped it to production in 9 months through strict architectural boundaries and gradual modernization.
-- **DigitalWorker Agent & Reviewer (<a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a> · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">overview video</a>):** Autonomous task-to-code-review (ticket-to-PR) AI coding agent and read-only ~100-item architecture reviewer (GitHub Apps, free trial, no card).
+- **DigitalWorker Agent & Reviewer (<a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a> · <a href="https://youtu.be/oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">overview video</a>):** Autonomous task-to-code-review (ticket-to-PR) AI coding agent and read-only ~100-item architecture reviewer (GitHub Apps, free trial, no card).
 - **Encapsulate CLI (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">NuGet</a>):** Free local `.NET 10` code-smell detector (Roslyn) that flags tangled design (*Feature Envy* and *Primitive Obsession*) in seconds — generated 100% end-to-end by DigitalWorker Agent (`Issue #27 → PR #29`, `132` unit tests).
 - **Trello AI Tool Server (Trello MCP Server):** Production `.NET` Model Context Protocol (MCP) server exposing 12 typed Trello board, list, and card tools for AI agents (`JSON-RPC stdio`).
 - **Analytics Entity Framework Provider (<a href="https://github.com/grandua/SsasEntityFrameworkProvider" target="_blank" rel="noopener noreferrer">SSAS Entity Framework Provider on GitHub</a>) & US Patent `#9,355,143`:** Open-source `.NET` provider that translates standard queries (`LINQ`) into multidimensional analytics queries (`MDX`) for sub-second reporting cubes (`SSAS / OLAP`).
 - **Domain Depth & Pedigree:** Deep vertical experience across **financial services, Wall Street trading & compliance, commercial lending/underwriting, accounting, and insurance** — 13 tier-1 enterprise clients, early eXtreme Programming (XP) team coached by XP co-author Ron Jeffries. **Private references available on request.**
+
+---
+
+## Specialized Capabilities & Engineering Know-How
+
+Beyond day-to-day full-stack and AI delivery, clients bring me in for hard structural problems most teams avoid:
+
+- **Database Structure Refactoring & Zero-Downtime Migrations:** Splitting monolith databases, moving tables across databases, and running versioned, reversible database schema updates (`EF Core Code First` migrations).
+- **Testable High-Volume Data Pipelines (ETL), Data Warehousing & Reporting (BI):** Side-effect-free, unit-tested, refactoring-friendly data integration and interactive business reporting (`SQL Server`, `SSAS`, `Power BI`, `Tableau`) without manual denormalization bottlenecks.
+- **Scaling Complexity Past 50K+ Lines:** Architecture designed to hold up as users, data volume, team size, business rules, and test combinations multiply.
+- **Single-Source Business Rules (Domain Models):** Eliminating duplicated validation and filtering logic across database, backend, and user interface (UI) so a business-rule change happens in one place.
+- **Automated Reversible Releases:** Kanban-aligned automated build-and-release pipelines (`CI/CD`) synchronized with database rollbacks, environments, configuration, branching, and work-item status.
 
 ---
 
@@ -130,18 +165,6 @@ I have a track record of organizing effective Agile and Lean (Kanban) processes,
 Unusually fast, low-risk application development and prototyping using a combination of automated database-schema updates (Entity Framework Code First migrations), Kanban, Agile architecture, automated test-first development (Test-Driven Development / TDD), and business-first software modeling (Domain-Driven Design / DDD) — now accelerated further by DigitalWorker's AI-assisted delivery.
 
 Financial services, accounting, and insurance experience.
-
----
-
-## Specialized Capabilities & Engineering Know-How
-
-Beyond day-to-day full-stack and AI delivery, clients bring me in for hard structural problems most teams avoid:
-
-- **Database Structure Refactoring & Zero-Downtime Migrations:** Splitting monolith databases, moving tables across databases, and running versioned, reversible database schema updates (`EF Core Code First` migrations).
-- **Testable High-Volume Data Pipelines (ETL), Data Warehousing & Reporting (BI):** Side-effect-free, unit-tested, refactoring-friendly data integration and interactive business reporting (`SQL Server`, `SSAS`, `Power BI`, `Tableau`) without manual denormalization bottlenecks.
-- **Scaling Complexity Past 50K+ Lines:** Architecture designed to hold up as users, data volume, team size, business rules, and test combinations multiply.
-- **Single-Source Business Rules (Domain Models):** Eliminating duplicated validation and filtering logic across database, backend, and user interface (UI) so a business-rule change happens in one place.
-- **Automated Reversible Releases:** Kanban-aligned automated build-and-release pipelines (`CI/CD`) synchronized with database rollbacks, environments, configuration, branching, and work-item status.
 
 <details class="sg-details" data-details-id="technical_summary" markdown="1">
 <summary><strong>Technical Summary &amp; Architecture Depth (click to expand)</strong></summary>
@@ -208,8 +231,8 @@ Pick the fastest next step — whether you want a 15-minute scoping call, a boun
 
 <div class="sg-cta-grid">
   <div class="sg-cta-card sg-cta-card--primary">
-    <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--primary">Book a Free 15-min Diagnostic Fit Call</a>
-    <span class="sg-cta-sub">Fridays 1–7 PM ET · no pitch, direct technical scoping</span>
+    <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--primary">Book a Free 15-min Scoping Call</a>
+    <span class="sg-cta-sub">Free fit calls Fridays 1–7 PM ET. Need help sooner? Book a $150 call (100% credited) or email directly.</span>
   </div>
   <div class="sg-cta-card">
     <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer" class="sg-cta-btn sg-cta-btn--secondary">Try DigitalWorker Free Trial</a>
