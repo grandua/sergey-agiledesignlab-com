@@ -76,7 +76,7 @@ $updated = (Get-Item -LiteralPath $ResumePath).LastWriteTime.ToString("yyyy-MM-d
 $resumeFileName = Split-Path $ResumePath -Leaf
 
 $header = @(
-    "# Sergey Getmanets — Hands-On CTO, .NET & AI Architect"
+    "# Sergey Getmanets — Fractional CTO, Software Architect & AI Engineer"
     ""
     "> Personal services site: https://sergey.agiledesignlab.com/"
     "> Direct inquiry: sergey@agiledigitalworker.com"
