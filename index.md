@@ -24,7 +24,7 @@ I help startups and engineering teams build **from-scratch (0-to-1) `.NET + Type
 
 <p class="sg-utility-links">
   <strong>Paid Calls:</strong> <a href="https://cal.com/sergey-getmanets-c4kq8o/30min-advisory" target="_blank" rel="noopener noreferrer">30-min Advisory ($150)</a> · <a href="https://cal.com/sergey-getmanets-c4kq8o/60min-strategy" target="_blank" rel="noopener noreferrer">60-min Strategy Deep-Dive ($250)</a><br>
-  <strong>Direct &amp; Proof:</strong> <a href="mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">sergey@agiledigitalworker.com</a> · <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Resume (Google Drive)</strong></a> · <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">Portfolio &amp; Video Demos (Contra)</a> · <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker (Free Trial)</a>
+  <strong>Direct &amp; Proof:</strong> <a href="mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">sergey@agiledigitalworker.com</a> · <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Resume (Google Drive)</strong></a> · <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">Portfolio &amp; Video Demos (Contra)</a> · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">Watch Overview Video (YouTube)</a> · <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker (Free Trial)</a>
 </p>
 
 <div class="sg-clients">
@@ -109,11 +109,27 @@ I embed directly with founders, CTOs, and end users — **no layers of specs or 
 - **Commercial Underwriting Platform (~51.3K lines of code, solo from-scratch build):** ~2,300+ automated tests, sustained ~85 code commits/month for nearly a year alongside a full-time CTO role. Processes top-10 US bank digital PDFs sub-second with zero AI and 25+ page scanned PDFs via cloud document text extraction (OCR) + vision/language AI models (VLMs / LLMs) for cents per page — saving 15–30 minutes per report for 6 sales reps and an underwriter.
 - **Separate Greenfield Commercial System (~53K lines of code, ~4,000 automated tests in 5 months):** Delivered solo to production using the same enforced AI engineering workflow that DigitalWorker automates.
 - **Enterprise Legacy Rescue (9 months vs. 10-year stall):** Took over an order-management and billing platform stuck in development for 10 years and shipped it to production in 9 months through strict architectural boundaries and gradual modernization.
-- **DigitalWorker Agent & Reviewer (<a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a>):** Autonomous task-to-code-review (ticket-to-PR) AI coding agent and read-only ~100-item architecture reviewer (GitHub Apps, free trial, no card).
+- **DigitalWorker Agent & Reviewer (<a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a> · <a href="https://www.youtube.com/watch?v=oZ8WUoXZof4" target="_blank" rel="noopener noreferrer">overview video</a>):** Autonomous task-to-code-review (ticket-to-PR) AI coding agent and read-only ~100-item architecture reviewer (GitHub Apps, free trial, no card).
 - **Encapsulate CLI (<a href="https://www.nuget.org/packages/DigitalWorker.EncapsulateCLI" target="_blank" rel="noopener noreferrer">NuGet</a>):** Free local `.NET 10` code-smell detector (Roslyn) that flags tangled design (*Feature Envy* and *Primitive Obsession*) in seconds — generated 100% end-to-end by DigitalWorker Agent (`Issue #27 → PR #29`, `132` unit tests).
 - **Trello AI Tool Server (Trello MCP Server):** Production `.NET` Model Context Protocol (MCP) server exposing 12 typed Trello board, list, and card tools for AI agents (`JSON-RPC stdio`).
 - **Analytics Entity Framework Provider (<a href="https://github.com/grandua/SsasEntityFrameworkProvider" target="_blank" rel="noopener noreferrer">SSAS Entity Framework Provider on GitHub</a>) & US Patent `#9,355,143`:** Open-source `.NET` provider that translates standard queries (`LINQ`) into multidimensional analytics queries (`MDX`) for sub-second reporting cubes (`SSAS / OLAP`).
 - **Domain Depth & Pedigree:** Deep vertical experience across **financial services, Wall Street trading & compliance, commercial lending/underwriting, accounting, and insurance** — 13 tier-1 enterprise clients, early eXtreme Programming (XP) team coached by XP co-author Ron Jeffries. **Private references available on request.**
+
+---
+
+## General Summary
+
+I am a generalizing specialist capable of building software and IT systems from scratch.
+
+Extremely strong complexity management skills — Agile architecture, decomposition, emergent design, test automation — backed by 20+ years of IT experience, including work in mature Agile teams.
+
+I regularly produce reliable, simple and maintainable (easy to read, test, reuse, extend and modify) architecture, design and code — and I convey that knowledge to anyone interested.
+
+I have a track record of organizing effective Agile and Lean (Kanban) processes, automating and measuring quality, and building trust between development and business.
+
+Unusually fast, low-risk application development and prototyping using a combination of automated database-schema updates (Entity Framework Code First migrations), Kanban, Agile architecture, automated test-first development (Test-Driven Development / TDD), and business-first software modeling (Domain-Driven Design / DDD) — now accelerated further by DigitalWorker's AI-assisted delivery.
+
+Financial services, accounting, and insurance experience.
 
 ---
 
@@ -127,13 +143,52 @@ Beyond day-to-day full-stack and AI delivery, clients bring me in for hard struc
 - **Single-Source Business Rules (Domain Models):** Eliminating duplicated validation and filtering logic across database, backend, and user interface (UI) so a business-rule change happens in one place.
 - **Automated Reversible Releases:** Kanban-aligned automated build-and-release pipelines (`CI/CD`) synchronized with database rollbacks, environments, configuration, branching, and work-item status.
 
-<details class="sg-details">
-<summary><strong>Full Technical Stack &amp; Architecture Depth (click to expand)</strong></summary>
+<details class="sg-details" data-details-id="technical_summary" markdown="1">
+<summary><strong>Technical Summary &amp; Architecture Depth (click to expand)</strong></summary>
 
-- **Generative AI &amp; Agents:** Codex, Claude Code, Cursor, Devin, GitHub Copilot, OpenCode, Claude, Gemini, OpenAI, DeepSeek, local inference via Ollama; Model Context Protocol (MCP) C# SDK, RAG / embeddings, LLM Evaluation (evals), function calling, `Microsoft.Extensions.AI`, Microsoft Semantic Kernel, LangChain; vector stores (`LanceDB`, `ChromaDB`); Azure Document Intelligence, Azure OpenAI, Google Vertex AI; workflow automation (`n8n`, `make.com`, Power Automate, Zapier).
-- **Architecture &amp; Engineering Practices:** Clean Architecture with Rich Domain Models (not Anemic Domain Models), Domain-Driven Design (DDD), domain-coordinated executor-only infrastructure, layered modular monoliths, incremental legacy modernization (Strangler Fig), test-first TDD across app/ETL/DB code, SOLID, OOP mixed with immutable loop-less functional patterns, PEAA, GoF patterns, Microservices, CQRS, Event Sourcing.
-- **Core Stack &amp; Cloud:** `.NET 9/10`, `.NET Core`, C#, ASP.NET Core, REST &amp; OData Web API, Entity Framework Core (Code First migrations, Fluent API), Dapper; TypeScript, JavaScript, Angular, React, RxJS, SignalR, Jest; Python; PowerShell; Azure (`AZ-900` certified — Entra ID, RBAC, App Services, Azure Functions, Azure Monitor, Azure DevOps), GCP (Vertex AI), AWS; Docker, GitHub Actions, Octopus Deploy, xUnit / NUnit / Moq / NSubstitute / SonarQube.
-- **Data, BI &amp; Enterprise Integrations:** MS SQL Server, Azure SQL, PostgreSQL, IBM DB2, SSAS (multidimensional &amp; tabular), MDX, DAX, Power BI, Tableau, testable LINQ-based ETL, Power Query M, SharePoint Online &amp; Excel automation.
+Technology depth in .NET, Angular/TypeScript, scaffolding and rapid application development, database-to-code mappers (ORMs), databases, Agile data warehousing, business intelligence and reporting (BI), Excel automation, deployment and release automation, and AI integration (chatbots and agents — Microsoft Semantic Kernel, Model Context Protocol (MCP)).
+
+Exceptionally wide technology breadth: AI, cloud (Azure), .NET, single-page web application (SPA) JavaScript frameworks, asynchronous and reactive programming, high-volume data and business intelligence (BI) systems, test automation, and Agile (Kanban, eXtreme Programming / XP, Scrum) process expertise.
+
+Deep expertise in complexity and state management: test-first automated development (Test-Driven Development / TDD) for every type of code, regular code and database (DB) refactoring, incremental legacy modernization (Strangler Fig pattern), true object-oriented design (Real OOP) with Rich Domain Models (not Anemic Domain Models), Domain-Driven Design (DDD), SOLID principles, and functional programming (loop-less, immutable patterns).
+
+Well versed in Patterns of Enterprise Application Architecture (PEAA) and classic Gang of Four (GoF) Design Patterns.
+
+Complete full-stack engineer: not only single-page web apps (SPA) + .NET + Entity Framework, but also self-service automated data pipelines (Agile ETL), modern business intelligence (BI) and interactive reporting, Agile process, and Agile architecture. Full Microsoft stack + Angular/React + Power BI.
+
+Specialization: Line-of-business applications with web user interfaces (Web-UI) and databases; Rapid Application Development (RAD); scaling software with your business, effective complexity management — simple Agile architecture for small and large organizations. Complex problems solved fast and reliably.
+
+</details>
+
+<details class="sg-details" data-details-id="technical_skills" markdown="1">
+<summary><strong>Full Technical Skills (click to expand)</strong></summary>
+
+**Generative AI:**
+
+- **Agentic coding AI:** Devin, Codex, Cursor AI, GitHub Copilot, OpenCode, Claude Code.
+- **AI integration:** Retrieval-Augmented Generation (RAG) / embeddings, function calling, LLM Evaluation (evals), Microsoft.Extensions.AI, Model Context Protocol (MCP) C# SDK, Microsoft Semantic Kernel, LangChain.
+- **Large Language Models (LLMs):** Claude, Gemini, OpenAI/ChatGPT; open-source: DeepSeek, GLM, Kimi, BERT, T5 — local inference via Ollama.
+- **Natural Language Processing (NLP):** synthetic training-dataset generation, NLTK.
+- **Vector stores &amp; RAG tooling:** LanceDB, ChromaDB.
+- **No-code / fusion:** n8n, make.com, Power Automate, Zapier, LangFlow.
+
+**Cloud:** Azure (Azure Document Intelligence, Azure OpenAI, Azure DevOps, Entra ID, App Registrations, role-based access control / RBAC, Azure Monitor), Google Cloud (Vertex AI), AWS. Microsoft Azure Fundamentals (AZ-900) certified.
+
+**Architecture:** On all projects: system design and class design. On projects I architect — Clean Architecture with Rich Domain Model, Domain-Driven Design (DDD), domain-coordinated executor-only infrastructure, layered modular monolith. Used on client projects: Microservices, Micro Frontends, REST, Service-Oriented Architecture (SOA), component-based, N-tier, Command Query Responsibility Segregation (CQRS), Event Sourcing, dimensional data warehousing, multidimensional and tabular modeling, vector databases, Patterns of Enterprise Application Architecture (PEAA), Gang of Four (GoF) patterns, Unified Modeling Language (UML).
+
+**Languages:** C#, TypeScript, JavaScript, Python, PowerShell, MSBuild.
+
+**Query languages:** LINQ, RxJS, SQL, Power Query M, DAX, MDX, VizQL, regular expressions.
+
+**Frameworks &amp; libraries (.NET):** .NET, .NET Core, .NET Framework 1–4.8, ASP.NET Core, ASP.NET, RESTful web services, OData Web API, async/await, multi-threading, PLINQ/TPL.
+
+**Web:** Angular, React, RxJS, HTML, CSS, Jest, jQuery, Angular Material, Bootstrap, JSON, SignalR, webhooks (publisher and subscriber); Auth0, OpenID, CORS.
+
+**Data access:** Object-Relational Mapping (ORM) patterns and tools — LINQ, Entity Framework Core (Code First migrations, Fluent API), EF 4.1–6.1, Dapper, ADO.NET, ADOMD.NET.
+
+**Databases:** MS SQL Server 2005–2019, Azure SQL, PostgreSQL, IBM DB2, SQL Server Analysis Services (SSAS, multidimensional + tabular), Azure Analysis Services; data modeling, performance optimization, testable data pipelines (ETL), profiling, dev-side administration. **Business Intelligence (BI) &amp; reporting:** Power BI, Tableau. **Testable data pipelines (ETL):** EntityFramework.Extended, LINQ to SQL/CSV/Excel; self-service — Power Query, M, PowerQueryNet; SqlBulkCopy, SharePoint Client-Side Object Model (CSOM).
+
+**Continuous Delivery (CD) &amp; build:** Docker, Git, Azure DevOps, GitHub Actions, MSBuild, EF migrations, NuGet, npm, yarn, pip, Octopus Deploy. **Continuous Integration (CI) &amp; quality:** xUnit.net, NUnit, MSTest, Jest, Moq, NSubstitute, SonarQube, ReSharper.
 
 </details>
 

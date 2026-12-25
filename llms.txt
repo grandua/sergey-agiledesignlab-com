@@ -5,7 +5,7 @@
 > Lead CTO Resume (Google Drive): https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing
 > Portfolio & video demos: https://contra.com/sergey_getmanets_ksayq94y
 > Product (free trial, no card): https://agiledigitalworker.com/
-> Source resume: Sergey G lead CV.docx (last modified 2026-12-24)
+> Source resume: Sergey G lead CV.docx (last modified 2026-12-25)
 
 ## Key Offers
 - 15-min Diagnostic Fit Call: Free (Fridays 1-7 PM ET) — https://cal.com/sergey-getmanets-c4kq8o/15min-fit
@@ -191,7 +191,7 @@ Software Architect, .NET and BI
 
 - Risk and client-attrition SSAS cubes + web/Excel reporting; SharePoint Online file-integration utility; Excel as code-free validating front end; testable ETL; Naked Objects MVC reference-data Web-UI; CI/CD + code-quality metrics; consulting on AD rollout and datacenter-to-cloud (AWS) migration; architecture artifacts and hiring standards; external software and team acquisition evaluations.
 
-- Environment: Test-driven Development (TDD) + Domain-driven Development (DDD), tight startup budget, embedded with stakeholder, users and DevOps; SQL Server 2012, O365, AWS (EC2, S3), Git+Gitflow, JIRA Kanban. Stack: .NET, xUnit, EF + EF.Extended, ASP.NET MVC, Naked Objects MVC, SSAS multidimensional, MDX, DevExpress PivotGrid, O365 SharePoint Online.
+- Environment: Test-driven Development (TDD) + Domain-Driven Design (DDD), tight startup budget, embedded with stakeholder, users and DevOps; SQL Server 2012, O365, AWS (EC2, S3), Git+Gitflow, JIRA Kanban. Stack: .NET, xUnit, EF + EF.Extended, ASP.NET MVC, Naked Objects MVC, SSAS multidimensional, MDX, DevExpress PivotGrid, O365 SharePoint Online.
 
 ### General Summary
 
@@ -203,7 +203,7 @@ I regularly produce reliable, simple and maintainable (easy to read, test, reuse
 
 I have a track record of organizing effective Agile and Lean (Kanban) processes, automating and measuring quality, and building trust between development and business.
 
-Unusually fast, low-risk application development and prototyping using a combination of Entity Framework Code First migrations, Kanban, Agile architecture, Test-driven development (TDD), and Domain-driven Development (DDD) — now accelerated further by DigitalWorker's AI-assisted delivery.
+Unusually fast, low-risk application development and prototyping using a combination of Entity Framework Code First migrations, Kanban, Agile architecture, Test-driven development (TDD), and Domain-Driven Design (DDD) — now accelerated further by DigitalWorker's AI-assisted delivery.
 
 Financial services, accounting and insurance experience
 

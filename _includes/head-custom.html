@@ -276,10 +276,28 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectMailtoUtms);
-  } else {
+  function wireDetailsTracking() {
+    document.querySelectorAll('details[data-details-id]').forEach(function (d) {
+      if (d.dataset.dwTracked) return;
+      d.dataset.dwTracked = '1';
+      d.addEventListener('toggle', function () {
+        track('details_toggled', {
+          details_id: d.getAttribute('data-details-id'),
+          open: d.open
+        });
+      });
+    });
+  }
+
+  function onReady() {
     injectMailtoUtms();
+    wireDetailsTracking();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', onReady);
+  } else {
+    onReady();
   }
 })();
 </script>
