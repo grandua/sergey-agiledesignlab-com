@@ -207,22 +207,26 @@
     });
   }
 
-  function wireDetailsTracking() {
-    document.querySelectorAll('details[data-details-id]').forEach(function (d) {
-      if (d.dataset.dwTracked) return;
-      d.dataset.dwTracked = '1';
-      d.addEventListener('toggle', function () {
-        track('details_toggled', {
-          details_id: d.getAttribute('data-details-id'),
-          open: d.open
-        });
-      });
-    });
+  // Collapsed-region ("Show details") tracking: fires on open and close.
+  // 'toggle' does not bubble, but capture-phase listeners on document still see it.
+  function detailsSlug(text) {
+    return text.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_{2,}/g, '_').substring(0, 60);
   }
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d || d.tagName !== 'DETAILS') return;
+    var summary = d.querySelector('summary');
+    var text = summary ? summary.textContent.replace(/\s+/g, ' ').trim() : '';
+    if (!text) return;
+    track('details_toggled', {
+      details_name: d.getAttribute('data-details-id') || detailsSlug(text),
+      details_state: d.open ? 'opened' : 'closed',
+      details_text: text.substring(0, 120)
+    });
+  }, true);
 
   function onReady() {
     injectMailtoUtms();
-    wireDetailsTracking();
   }
 
   if (document.readyState === 'loading') {
