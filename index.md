@@ -11,7 +11,7 @@ description: 20+ yrs Fractional CTO, Software Architect & Forward-Deployed AI En
       <div>
         <div class="eyebrow-pill">Fractional &amp; Startup Chief Technology Officer (CTO) · Software Architect · Forward-Deployed AI Engineer</div>
         <h1 class="hero-title">Ship software <em>4–6× faster</em> than regular AI on day one and keep pulling away past 50K+ lines, or rescue stalled AI and legacy code without starting over.</h1>
-        <p class="hero-copy">I help startups and engineering teams build new <code>.NET + TypeScript</code> systems from scratch, stabilize brittle AI-generated or legacy apps, and ship production AI integrations. Backed by 20+ years hands-on across Wall Street, Fortune 500, and startups, and powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and code-review assistant I built at <strong>Agile Design LLC</strong>.</p>
+        <p class="hero-copy">I help startups and engineering teams build new <code>.NET + TypeScript</code> systems from scratch, stabilize brittle AI-generated or legacy apps, and ship production AI integrations. Backed by 20+ years hands-on across Wall Street, Fortune 500, and startups, and powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and code-review assistant I built at Agile Design llc.</p>
         <div class="hero-actions">
           <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Book a Free 15-min Scoping Call</a>
           <a href="#services" class="btn btn-sec">See Fixed-Scope Diagnostics ($950 / $2,800)</a>
@@ -38,7 +38,7 @@ description: 20+ yrs Fractional CTO, Software Architect & Forward-Deployed AI En
           <div class="stat-item"><div class="stat-val">#9,355,143</div><div class="stat-lbl">Granted US Patent · AZ-900</div></div>
         </div>
         <div class="profile-clients">
-          <strong>Past Enterprise &amp; Financial Clients:</strong> Microsoft · Dell · JPMorgan Chase · Citadel · BNY Mellon · Credit Suisse · UBS · Bank of America · Citibank · Verisk Analytics · Lab49 · SunGard · Vantage Commodities
+          <strong>Past Enterprise &amp; Financial Clients:</strong> Microsoft · Dell · JPMorgan Chase · Citadel · BNY Mellon · Credit Suisse · UBS · Bank of America · Citibank · Verisk Analytics · Lab49 · SunGard · Simmons Capital · Vantage Commodities
         </div>
       </aside>
     </div>
