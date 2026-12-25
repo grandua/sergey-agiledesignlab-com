@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% include head-custom.html %}
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="{{ '/' | relative_url }}" class="brand">
+      <img src="{{ '/assets/sergey-headshot.jpg' | relative_url }}" alt="Sergey Getmanets" width="28" height="28">
+      <span>Sergey Getmanets</span>
+      <span class="sub">· CTO · Architect · AI Engineer</span>
+    </a>
+    <nav class="nav-items" aria-label="Primary navigation">
+      <a href="#why">Why Me</a>
+      <a href="#reducing-your-risks">Risks</a>
+      <a href="#services">Services</a>
+      <a href="#proof">Proof</a>
+      <a href="#capabilities">Stack</a>
+      <a class="nav-btn" href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer">Book Free Call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  {{ content }}
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div><strong>Sergey Getmanets</strong> · Agile Design LLC · US Patent #9,355,143 · Microsoft Azure AZ-900 · Master's in Economic Statistics</div>
+    <div class="footer-links">
+      <a href="mailto:sergey@agiledigitalworker.com?subject=Engineering%20Services%20Inquiry">Email</a> ·
+      <a href="https://docs.google.com/document/d/1lkg2_oCPXAiXRqyGn4Sa0guxWJUexwZo/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a> ·
+      <a href="https://contra.com/sergey_getmanets_ksayq94y" target="_blank" rel="noopener noreferrer">Contra</a> ·
+      <a href="https://github.com/grandua" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/grand/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+      <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
