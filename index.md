@@ -9,7 +9,7 @@ description: 20+ yrs hands-on CTO & Software Architect (.NET, TypeScript, Azure,
 **Hands-On CTO, Software Architect & AI-Augmented Delivery**  
 *Saving the world from spaghetti code.*
 
-I help startups and engineering teams build **0-to-1 `.NET + TypeScript` systems**, rescue **stalled AI-generated or legacy codebases**, and ship **production AI integrations** that stay fast past 50K+ lines. 20+ years hands-on across Wall Street, Fortune 500, and startups — now powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
+I help startups and engineering teams build **0-to-1 `.NET + TypeScript` systems**, rescue **stalled AI-generated or legacy codebases**, and ship **production AI integrations**. Solutions that I build stay fast to grow past 50K+ lines of code. 20+ years hands-on across Wall Street, Fortune 500, and startups — now powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and PR reviewer I built at **Agile Design LLC**.
 
 <div class="sg-cta-grid">
   <div class="sg-cta-card sg-cta-card--primary">
@@ -33,7 +33,7 @@ I help startups and engineering teams build **0-to-1 `.NET + TypeScript` systems
 
 ---
 
-## Why Companies Bring Me In
+## Why To Bring Me In
 
 **AI types code ~100× faster than your best developer. Yet teams ship 1.26× faster at best — and 19% slower on mature codebases.** Typing was never the bottleneck.
 
@@ -130,7 +130,7 @@ Beyond day-to-day full-stack and AI delivery, clients bring me in for hard struc
 <details class="sg-details">
 <summary><strong>Full Technical Stack &amp; Architecture Depth (click to expand)</strong></summary>
 
-- **Generative AI &amp; Agents:** Claude, Claude Code, Codex, Cursor, Devin, GitHub Copilot, OpenCode, Gemini, OpenAI, DeepSeek, local inference via Ollama; Model Context Protocol (MCP) C# SDK, RAG / embeddings, LLM Evaluation (evals), function calling, `Microsoft.Extensions.AI`, Microsoft Semantic Kernel, LangChain; vector stores (`LanceDB`, `ChromaDB`); Azure Document Intelligence, Azure OpenAI, Google Vertex AI; workflow automation (`n8n`, `make.com`, Power Automate, Zapier).
+- **Generative AI &amp; Agents:** Codex, Claude Code, Cursor, Devin, GitHub Copilot, OpenCode, Claude, Gemini, OpenAI, DeepSeek, local inference via Ollama; Model Context Protocol (MCP) C# SDK, RAG / embeddings, LLM Evaluation (evals), function calling, `Microsoft.Extensions.AI`, Microsoft Semantic Kernel, LangChain; vector stores (`LanceDB`, `ChromaDB`); Azure Document Intelligence, Azure OpenAI, Google Vertex AI; workflow automation (`n8n`, `make.com`, Power Automate, Zapier).
 - **Architecture &amp; Engineering Practices:** Clean Architecture with Rich Domain Models (not Anemic Domain Models), Domain-Driven Design (DDD), domain-coordinated executor-only infrastructure, layered modular monoliths, incremental legacy modernization (Strangler Fig), test-first TDD across app/ETL/DB code, SOLID, OOP mixed with immutable loop-less functional patterns, PEAA, GoF patterns, Microservices, CQRS, Event Sourcing.
 - **Core Stack &amp; Cloud:** `.NET 9/10`, `.NET Core`, C#, ASP.NET Core, REST &amp; OData Web API, Entity Framework Core (Code First migrations, Fluent API), Dapper; TypeScript, JavaScript, Angular, React, RxJS, SignalR, Jest; Python; PowerShell; Azure (`AZ-900` certified — Entra ID, RBAC, App Services, Azure Functions, Azure Monitor, Azure DevOps), GCP (Vertex AI), AWS; Docker, GitHub Actions, Octopus Deploy, xUnit / NUnit / Moq / NSubstitute / SonarQube.
 - **Data, BI &amp; Enterprise Integrations:** MS SQL Server, Azure SQL, PostgreSQL, IBM DB2, SSAS (multidimensional &amp; tabular), MDX, DAX, Power BI, Tableau, testable LINQ-based ETL, Power Query M, SharePoint Online &amp; Excel automation.
