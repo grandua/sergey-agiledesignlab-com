@@ -10,7 +10,7 @@ description: 20+ yrs Fractional CTO, Software Architect & Forward-Deployed AI En
     <div class="hero-grid">
       <div>
         <div class="eyebrow-pill">Fractional &amp; Startup Chief Technology Officer (CTO) · Software Architect · Forward-Deployed AI Engineer</div>
-        <h1 class="hero-title">Ship software <em>4–6× faster</em> than regular AI on day one and keep pulling away past 50K+ lines, or rescue stalled AI and legacy code without starting over.</h1>
+        <h1 class="hero-title">Ship software <em>4–6× faster</em> than regular AI on day one and keep pulling away past 50K+ lines, or rescue stalled AI and legacy code without starting over</h1>
         <p class="hero-copy">I help startups and engineering teams build new <code>.NET + TypeScript</code> systems from scratch, stabilize brittle AI-generated or legacy apps, and ship production AI integrations. Backed by 20+ years hands-on across Wall Street, Fortune 500, and startups, and powered by <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">DigitalWorker</a>, the autonomous AI engineering agent and code-review assistant I built at Agile Design llc.</p>
         <div class="hero-actions">
           <a href="https://cal.com/sergey-getmanets-c4kq8o/15min-fit" target="_blank" rel="noopener noreferrer" class="btn btn-pri">Book a Free 15-min Scoping Call</a>
