@@ -1,2 +1,18 @@
 _Current/
 .playwright-cli/
+
+# JetBrains IDE – non-shareable project settings
+# (shareable files like indexLayout.xml, vcs.xml and .idea/.gitignore stay under VCS)
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/libraries/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/httpRequests/
+.idea/markdown.xml
+.idea/modules.xml
+.idea/*.iml
+.idea/gradle.xml

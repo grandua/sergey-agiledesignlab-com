@@ -751,6 +751,205 @@ details.dw-acc[open] summary::after {
   font-size: 12.5px;
 }
 
+/* Portfolio Hub Grid & Individual Case-Study Pages */
+.pf-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.pf-hub-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.pf-hub-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+.pf-hub-thumb {
+  background: var(--band);
+  border-bottom: 1px solid var(--border-soft);
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+.pf-hub-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.pf-hub-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.pf-hub-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.pf-hub-body h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+.pf-hub-body p {
+  font-size: 14px;
+  color: var(--ink-2);
+  margin: 0 0 14px;
+  line-height: 1.5;
+  flex: 1;
+}
+.pf-hub-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.pf-hub-tags span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  background: var(--band);
+  border: 1px solid var(--border-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.pf-hub-more {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.pf-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.pf-kpi-tile {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.pf-kpi-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.pf-kpi-lbl {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.pf-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Portfolio Case Studies (/portfolio/) */
+.pf-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  margin: -2px 0 18px;
+}
+.pf-bvr {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.pf-box {
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.band:not(.band--subtle) .pf-box {
+  background: var(--band);
+}
+.pf-box h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14.5px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.pf-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.pf-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.pf-img-card,
+.pf-single-img {
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 12px;
+}
+.pf-single-img {
+  margin-bottom: 18px;
+}
+.pf-img-card a img,
+.pf-single-img a img,
+.pf-img-card video,
+.pf-single-img video {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #ffffff;
+}
+.pf-img-card video,
+.pf-single-img video {
+  background: #0f172a;
+}
+.pf-single-img--tall a img {
+  max-height: 460px;
+}
+.pf-cap {
+  font-size: 12.8px;
+  color: var(--muted);
+  margin-top: 8px;
+  line-height: 1.45;
+}
+.pf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 @media (max-width: 860px) {
   .nav-items, .brand .sub { display: none; }
   .hero-grid,
@@ -762,8 +961,14 @@ details.dw-acc[open] summary::after {
   .visual-proof,
   .cap-list,
   .cred-list,
-  .ft-grid {
+  .ft-grid,
+  .pf-bvr,
+  .pf-gallery,
+  .pf-hub-grid {
     grid-template-columns: 1fr;
+  }
+  .pf-kpi-strip {
+    grid-template-columns: 1fr 1fr;
   }
   .hero-title { font-size: 26px; }
   .or-right { text-align: left; }
