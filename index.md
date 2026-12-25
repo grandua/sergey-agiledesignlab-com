@@ -165,6 +165,11 @@ description: 20+ yrs Fractional CTO, Software Architect & Forward-Deployed AI En
       <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
     </div>
     <div class="offer-row">
+      <div><div class="or-name">Agile &amp; Semi-Agile Software Process Organization (Kanban, eXtreme Programming / XP, Scrum)</div><div class="or-time">Audit or ongoing coaching</div></div>
+      <div class="or-desc">Setting up practical, low-ceremony delivery processes tailored to your team — Kanban flow, eXtreme Programming (XP) Agile engineering practices (test-first TDD, continuous refactoring, automated quality gates), or pragmatic Scrum / semi-Agile hybrids — synchronized with automated releases (CI/CD) and business priorities so engineering and leadership build real trust.</div>
+      <div class="or-right"><div class="or-price or-price--sm">Custom / Sprint</div></div>
+    </div>
+    <div class="offer-row">
       <div><div class="or-name">DigitalWorker Agent / Reviewer Onboarding</div><div class="or-time">Custom</div></div>
       <div class="or-desc">Turnkey repository setup, custom engineering rules, and first code-review (PR) architecture audit. <em>(Self-serve free trial, no card: <a href="https://agiledigitalworker.com/" target="_blank" rel="noopener noreferrer">agiledigitalworker.com</a>)</em></div>
       <div class="or-right"><div class="or-price or-price--sm">Contact</div></div>

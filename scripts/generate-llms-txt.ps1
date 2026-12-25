@@ -104,6 +104,7 @@ $header = @(
     "- 0-to-1 Production Builds & Line-of-Business .NET + TypeScript Solutions (including architectural spikes, new-tech MVPs & blueprints): Custom / Sprint-based"
     "- AI Integration & Agent Readiness Audit / Sprint (MCP servers, LLM/VLM, RAG, LLM evals, hybrid cost optimization): Custom / Sprint-based (1-2 weeks)"
     "- Legacy Rescue, Architecture Advisory & Fractional CTO / Team Coaching (Strangler Fig modernization, vibe-code rescue, database schema refactoring): Custom / Sprint-based"
+    "- Agile & Semi-Agile Software Process Organization (Kanban, eXtreme Programming / XP, Scrum — low-ceremony delivery flow, XP Agile engineering practices, CI/CD & quality gates): Custom / Sprint-based"
     "- DigitalWorker Agent / Reviewer Onboarding: Contact for pricing (self-serve free trial at https://agiledigitalworker.com/)"
     ""
     "## Resume Content (Extracted)"
