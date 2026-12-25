@@ -1,12 +1,12 @@
-<!-- Person entity schema for search / AI-search (GEO) -->
+<!-- Person & OfferCatalog entity schema for search / AI-search (SEO & AEO/GEO) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "@id": "https://sergey.agiledesignlab.com/#person",
   "name": "Sergey Getmanets",
-  "jobTitle": "Hands-On CTO & Software Architect",
-  "description": "20+ years hands-on CTO & Software Architect (.NET / C#, TypeScript, Azure, AI agents). 0-to-1 builds, vibe-code & legacy rescues, and fixed-scope AI codebase diagnostics.",
+  "jobTitle": "Hands-On CTO, Software Architect & Forward-Deployed Engineer",
+  "description": "20+ years hands-on CTO & Software Architect (.NET / C#, TypeScript, Azure, AI agents). 0-to-1 line-of-business .NET + TypeScript builds, AI-code & legacy rescues, database refactoring, and fixed-scope codebase diagnostics.",
   "url": "https://sergey.agiledesignlab.com/",
   "email": "mailto:sergey@agiledigitalworker.com",
   "worksFor": {
@@ -20,18 +20,175 @@
     "https://github.com/grandua",
     "https://agiledigitalworker.com/"
   ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+      "url": "https://www.credly.com/badges/993de1a3-f74a-4849-a5a5-d067b0080ab2/public_url"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Master's Degree in Economic Statistics (Economist)"
+    }
+  ],
   "knowsAbout": [
     ".NET",
     "C#",
     "TypeScript",
+    "Line-of-Business .NET and TypeScript Applications",
     "Software Architecture",
     "Clean Architecture",
+    "Rich Domain Model",
+    "Domain-Driven Design (DDD)",
+    "Test-Driven Development (TDD)",
     "AI Coding Agents",
+    "AI Codebase Audit",
     "Model Context Protocol (MCP)",
+    "RAG",
+    "LLM Evaluation",
+    "Legacy Modernization",
+    "Strangler Fig Pattern",
+    "Database Schema Refactoring",
+    "Testable High-Volume ETL",
+    "Fractional CTO",
+    "Forward Deployed Engineering",
+    "Financial Services Software",
     "Azure"
-  ]
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Engineering, Architecture & AI Consulting Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "15-min Diagnostic Fit Call",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://cal.com/sergey-getmanets-c4kq8o/15min-fit"
+      },
+      {
+        "@type": "Offer",
+        "name": "30-min Technical Advisory Call",
+        "price": "150",
+        "priceCurrency": "USD",
+        "url": "https://cal.com/sergey-getmanets-c4kq8o/30min-advisory"
+      },
+      {
+        "@type": "Offer",
+        "name": "60-min Architecture & AI Strategy Deep-Dive",
+        "price": "250",
+        "priceCurrency": "USD",
+        "url": "https://cal.com/sergey-getmanets-c4kq8o/60min-strategy"
+      },
+      {
+        "@type": "Offer",
+        "name": "48-Hour Single-Module AI Code & Architecture Triage",
+        "price": "950",
+        "priceCurrency": "USD",
+        "url": "https://sergey.agiledesignlab.com/#services"
+      },
+      {
+        "@type": "Offer",
+        "name": "5-Day AI-Codebase & Architecture Diagnostic + 1 Live Pilot PR",
+        "price": "2800",
+        "priceCurrency": "USD",
+        "url": "https://sergey.agiledesignlab.com/#services"
+      },
+      {
+        "@type": "Offer",
+        "name": "0-to-1 Production Builds & Line-of-Business .NET + TypeScript Solutions",
+        "url": "https://sergey.agiledesignlab.com/#services"
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Integration & Agent Readiness Audit / Sprint (MCP, RAG, LLM Evals)",
+        "url": "https://sergey.agiledesignlab.com/#services"
+      },
+      {
+        "@type": "Offer",
+        "name": "Legacy Rescue, Architecture Advisory & Fractional CTO / Team Coaching",
+        "url": "https://sergey.agiledesignlab.com/#services"
+      }
+    ]
+  }
 }
 </script>
+
+<!-- Lightweight CTA & layout styles layered cleanly on jekyll-theme-primer -->
+<style>
+  .sg-cta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin: 18px 0 14px;
+  }
+  .sg-cta-card {
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    padding: 12px 14px;
+    background: #f6f8fa;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .sg-cta-card--primary {
+    border-color: #0969da;
+    background: #f0f6ff;
+  }
+  .sg-cta-btn {
+    display: inline-block;
+    text-align: center;
+    font-weight: 600;
+    padding: 9px 14px;
+    border-radius: 6px;
+    text-decoration: none !important;
+  }
+  .sg-cta-btn--primary {
+    background: #0969da;
+    color: #ffffff !important;
+  }
+  .sg-cta-btn--primary:hover {
+    background: #0550ae;
+  }
+  .sg-cta-btn--secondary {
+    background: #ffffff;
+    color: #24292f !important;
+    border: 1px solid #afb8c1;
+  }
+  .sg-cta-btn--secondary:hover {
+    background: #eaeef2;
+  }
+  .sg-cta-sub {
+    font-size: 12.5px;
+    color: #57606a;
+    line-height: 1.35;
+  }
+  .sg-utility-links {
+    font-size: 14px;
+    line-height: 1.65;
+    margin: 8px 0 14px;
+  }
+  .sg-clients {
+    font-size: 13.5px;
+    color: #424a53;
+    background: #f6f8fa;
+    border-left: 3px solid #0969da;
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    margin: 12px 0 18px;
+  }
+  .sg-details {
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 14px 0;
+    background: #f6f8fa;
+  }
+  .sg-details summary {
+    cursor: pointer;
+    padding: 2px 0;
+  }
+</style>
 
 <!-- PostHog sitewide analytics — same project as agiledigitalworker.com. Self-exclusion: visit /?no_track once per browser. -->
 <script>
